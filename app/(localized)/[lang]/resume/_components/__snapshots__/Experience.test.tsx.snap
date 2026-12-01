@@ -47,7 +47,7 @@ exports[`Experience component renders the component 1`] = `
           <ul
             class="pl-3.5 [&_li]:relative [&_li]:text-[12pt] [&_li]:text-justify [&_li]:before:content-['•'] [&_li]:before:absolute [&_li]:before:-left-2.5"
           >
-                        <li
+            <li
               class="items-baseline flex gap-x-1.5 "
               data-testid="visibility-control"
               data-visible=""
@@ -59,7 +59,7 @@ exports[`Experience component renders the component 1`] = `
               />
               Used AI agents to build a CX Admin Portal that unified customer, order, and subscription workflows, moved manual scripts into the UI, removed Algolia dependency, and enabled prompt-driven feature development through documented patterns;
             </li>
-<li
+            <li
               class="items-baseline flex gap-x-1.5 "
               data-testid="visibility-control"
               data-visible=""
