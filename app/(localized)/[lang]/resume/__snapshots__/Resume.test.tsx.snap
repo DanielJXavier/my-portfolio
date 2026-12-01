@@ -101,7 +101,7 @@ exports[`Resume page (Client-side) renders the page 1`] = `
       >
         A Senior/Lead Front-End Engineer with 14+ years of experience helping US-based companies build intuitive user interfaces, ensuring code quality, high performance, scalability, accessibility, and security. Specialized in React, Next.js, TypeScript, and Tailwind CSS, now powered by top AI tools to go even faster.
 
-Currently working at Lovevery, delivering meaningful projects like the New Checkout with a net gain of 7.3 new checkouts per day and the ERC launch to reach more than 455k customers in just a few months.
+Currently working at Lovevery, delivering meaningful projects like the New Checkout, with a net gain of 7.3 new checkouts per day.
 
 The most exciting thing about Front-End is combining clean code, best practices, and design to create products that truly make a difference for real users and bring remarkable business results!
       </textarea>
@@ -1680,18 +1680,6 @@ The most exciting thing about Front-End is combining clean code, best practices,
                   type="checkbox"
                 />
                 Built a new Stripe-powered checkout experience supporting 4 countries and 5 languages, resulting in a net gain of +7.3 checkouts/day and 20% higher test coverage;
-              </li>
-              <li
-                class="items-baseline flex gap-x-1.5 "
-                data-testid="visibility-control"
-                data-visible=""
-              >
-                <input
-                  checked=""
-                  class="print:hidden"
-                  type="checkbox"
-                />
-                Launched the ERC product journey that reached 455K+ new customers in just a few months, helping scale Lovevery's ecommerce reach and conversion funnel.
               </li>
               <li
                 class="mt-1 items-baseline flex gap-x-1.5 "
