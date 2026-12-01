@@ -11,6 +11,7 @@
     "lovevery-1": {
       "role": "Senior Front-End Engineer",
       "accomplishments": [
+        "Used AI agents to build a CX Admin Portal that unified customer, order, and subscription workflows, moved manual scripts into the UI, removed Algolia dependency, and enabled prompt-driven feature development through documented patterns;",
         "Reduced front-end build time by 95% (40s → 2s) through deep refactoring and dependency optimization, accelerating CI/CD pipelines and developer iteration speed;",
         "Built a new Stripe-powered checkout experience supporting 4 countries and 5 languages, resulting in a net gain of +7.3 checkouts/day and 20% higher test coverage;"
       ]

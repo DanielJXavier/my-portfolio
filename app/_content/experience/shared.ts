@@ -32,7 +32,7 @@ export const experience: Experience[] = [
       "vercel",
     ],
     resume: true,
-    resumeAccomplishments: [1, 2],
+    resumeAccomplishments: [1, 2, 3],
     hasBlackLogo: false,
     hidden: false,
   },

@@ -11,6 +11,7 @@
     "lovevery-1": {
       "role": "Desenvolvedor Front-End Sênior",
       "accomplishments": [
+        "Usei agentes de IA para criar um portal administrativo de CX que unificou fluxos de clientes, pedidos e assinaturas, levou scripts manuais para a interface, removeu a dependência do Algolia e permitiu que stakeholders adicionassem funcionalidades com prompts e padrões documentados;",
         "Construi o novo checkout, integrado com o Stripe, com um aumento líquido de 7,3 checkouts por dia, oferecendo suporte a 4 países e 5 idiomas, e melhorando a cobertura do código em mais de 20%;",
         "Otimizei o repositório principal do front-end reduzindo o tempo de build de 40s para 2s, sem comprometer a qualidade do código e o desempenho;"
       ]
