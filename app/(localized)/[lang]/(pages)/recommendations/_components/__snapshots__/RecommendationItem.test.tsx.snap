@@ -52,7 +52,7 @@ exports[`RecommendationItem component renders the component 1`] = `
       <blockquote
         class="mb-4 text-sm xl:text-base text-justify"
       >
-        Meeting him at our team retreat in Panama confirmed what I’d seen remotely: he’s easy to work with and invested in the team. I’d hire him again.
+        Meeting him at our team retreat in Panama confirmed what I'd seen remotely: he's easy to work with and invested in the team. I'd hire him again.
       </blockquote>
     </section>
   </article>
