@@ -11,7 +11,8 @@ export default function Menu() {
   return <MenuContent key={pathname} pathname={pathname} />;
 }
 
-function MenuContent({ pathname }: Readonly<{ pathname: string }>) {
+
+const MenuContent = ({ pathname }: Readonly<{ pathname: string }>) => {
   const { lang, menu } = useSiteContent();
 
   const [menuOpen, setMenuOpen] = useState(false);
@@ -74,4 +75,4 @@ function MenuContent({ pathname }: Readonly<{ pathname: string }>) {
       </ul>
     </nav>
   );
-}
+};

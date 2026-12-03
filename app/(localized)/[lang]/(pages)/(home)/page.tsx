@@ -56,15 +56,15 @@ const TECHNOLOGY_BADGES = [
   },
 ] as const;
 
-export async function generateMetadata({
+export const generateMetadata = async ({
   params,
 }: {
   params: Promise<{ lang: Lang }>;
-}): Promise<Metadata> {
+}): Promise<Metadata> => {
   const { lang } = await params;
 
   return { alternates: getLocalizedAlternates("home", lang) };
-}
+};
 
 export default async function Page({
   params,

@@ -28,7 +28,7 @@ for (const lang of Object.keys(locales) as Lang[]) {
   );
 }
 
-export function getLanguagesContent(lang: Lang): LanguageContent {
+export const getLanguagesContent = (lang: Lang): LanguageContent => {
   const locale = locales[lang];
 
   return {
@@ -37,4 +37,4 @@ export function getLanguagesContent(lang: Lang): LanguageContent {
       ...locale.items[language.languageId],
     })),
   };
-}
+};

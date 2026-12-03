@@ -30,7 +30,7 @@ export type SiteContent = {
   menu: Array<{ key: SiteMenuKey; href: string; title: string }>;
 };
 
-export function getSiteContent(lang: Lang): SiteContent {
+export const getSiteContent = (lang: Lang): SiteContent => {
   const locale = locales[lang];
 
   return {
@@ -40,4 +40,4 @@ export function getSiteContent(lang: Lang): SiteContent {
     themeSwitcher: locale.themeSwitcher,
     menu: menu.map((key) => ({ key, ...locale.menu[key] })),
   };
-}
+};

@@ -2,6 +2,7 @@ import { defineConfig, globalIgnores } from "eslint/config";
 import nextVitals from "eslint-config-next/core-web-vitals";
 import prettier from "eslint-config-prettier/flat";
 import stylistic from "@stylistic/eslint-plugin";
+import preferArrowFunctions from "eslint-plugin-prefer-arrow-functions";
 
 // Keep multiline calls and declarations visually separate from nearby statements.
 const multilineExpressionStatement = {
@@ -29,9 +30,26 @@ export default defineConfig([
   ...nextVitals,
   prettier,
   {
-    plugins: { "@stylistic": stylistic },
+    plugins: {
+      "@stylistic": stylistic,
+      "prefer-arrow-functions": preferArrowFunctions,
+    },
     rules: {
       curly: ["error", "all"],
+      "func-style": ["error", "expression"],
+      "arrow-body-style": ["error", "as-needed"],
+      "prefer-arrow-functions/prefer-arrow-functions": [
+        "error",
+        {
+          allowedNames: [],
+          allowNamedFunctions: false,
+          allowObjectProperties: false,
+          classPropertiesAllowed: false,
+          disallowPrototype: false,
+          returnStyle: "implicit",
+          singleReturnOnly: false,
+        },
+      ],
       "@stylistic/padding-line-between-statements": [
         "error",
         ...requireBlankLinesAround(multilineExpressionStatement),

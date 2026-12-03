@@ -11,9 +11,9 @@ import { getLocalizedContent } from "@/app/_hooks/useLocalizedContent";
 
 export type LocalizedNotFoundContent = NotFoundContent & { lang: Lang };
 
-export function useNotFoundContent(): LocalizedNotFoundContent {
+export const useNotFoundContent = (): LocalizedNotFoundContent => {
   const pathname = usePathname();
   const lang = getCurrentLang(pathname) ?? "en";
 
   return getLocalizedContent(lang, getNotFoundContent);
-}
+};

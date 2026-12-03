@@ -1,12 +1,12 @@
 import type { Lang } from "@/i18n-config";
 
-export function validateLocaleKeys<Item>(
+export const validateLocaleKeys = <Item>(
   domain: string,
   lang: Lang,
   staticItems: readonly Item[],
   localeItems: Record<string, unknown>,
   getId: (item: Item) => string,
-) {
+) => {
   const staticIds = staticItems.map(getId);
   const staticIdSet = new Set(staticIds);
 
@@ -39,4 +39,4 @@ export function validateLocaleKeys<Item>(
   const message = `${domain} content keys do not match for locale "${lang}".`;
 
   throw new Error([message, ...issues].join("\n"));
-}
+};

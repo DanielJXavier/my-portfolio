@@ -11,7 +11,7 @@ declare global {
 
 Cypress.Commands.add("visitDarkTheme", (url, isDarkTheme = true) =>
   cy.visit(url, {
-    onBeforeLoad(win) {
+    onBeforeLoad: (win) => {
       cy.stub(win, "matchMedia")
         .withArgs("(prefers-color-scheme: dark)")
         .returns({

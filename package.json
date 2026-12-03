@@ -67,6 +67,7 @@
     "eslint": "^10.16.0",
     "eslint-config-next": "^16.4.6",
     "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-prefer-arrow-functions": "^3.10.2",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
     "negotiator": "^1.1.0",

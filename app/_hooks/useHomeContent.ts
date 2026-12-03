@@ -8,6 +8,4 @@ import {
 
 export type LocalizedHomeContent = LocalizedContent<HomeContent>;
 
-export function useHomeContent(): LocalizedHomeContent {
-  return useLocalizedContent(getHomeContent);
-}
+export const useHomeContent = (): LocalizedHomeContent => useLocalizedContent(getHomeContent);

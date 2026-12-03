@@ -5,7 +5,7 @@ import { addMatchImageSnapshotPlugin } from "@simonsmith/cypress-image-snapshot/
 export default defineConfig({
   e2e: {
     baseUrl: "http://localhost:3000",
-    setupNodeEvents(on) {
+    setupNodeEvents: (on) => {
       addMatchImageSnapshotPlugin(on);
 
       on("before:browser:launch", (browser, launchOptions) => {

@@ -8,9 +8,7 @@ import GlobalNotFoundShell from "./GlobalNotFoundShell";
 jest.mock("next/navigation");
 
 jest.mock("@/app/(localized)/[lang]/not-found", () => {
-  function MockNotFound() {
-    return <div>Not found</div>;
-  }
+  const MockNotFound = () => <div>Not found</div>;
 
   return MockNotFound;
 });

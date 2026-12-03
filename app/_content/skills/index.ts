@@ -48,7 +48,7 @@ for (const lang of Object.keys(locales) as Lang[]) {
   );
 }
 
-function validateResumeSkillKeys() {
+const validateResumeSkillKeys = () => {
   const hardSkillIds = new Set(hardSkills.map(({ key }) => key));
   const softSkillIds = new Set(softSkills.map(({ key }) => key));
 
@@ -75,11 +75,11 @@ function validateResumeSkillKeys() {
   }
 
   throw new Error(issues.join("\n"));
-}
+};
 
 validateResumeSkillKeys();
 
-export function getSkillsContent(lang: Lang): SkillContent {
+export const getSkillsContent = (lang: Lang): SkillContent => {
   const locale = locales[lang];
 
   return {
@@ -94,4 +94,4 @@ export function getSkillsContent(lang: Lang): SkillContent {
     chosenHardSkills: [...chosenHardSkills],
     chosenSoftSkills: [...chosenSoftSkills],
   };
-}
+};

@@ -6,11 +6,11 @@ import { getSkillsContent } from "@/app/_content/skills";
 
 import Skills from "./Skills";
 
-export async function generateMetadata({
+export const generateMetadata = async ({
   params,
 }: {
   params: Promise<{ lang: Lang }>;
-}): Promise<Metadata> {
+}): Promise<Metadata> => {
   const { lang } = await params;
   const { title } = getSkillsContent(lang);
 
@@ -18,8 +18,10 @@ export async function generateMetadata({
     title,
     alternates: getLocalizedAlternates("skills", lang),
   };
-}
+};
 
 export default function Page() {
-  return <Skills />;
+  return (
+    <Skills />
+  );
 }

@@ -9,11 +9,11 @@ import School from "@/app/_icons/School";
 
 import EducationItem from "./_components/EducationItem";
 
-export async function generateMetadata({
+export const generateMetadata = async ({
   params,
 }: {
   params: Promise<{ lang: Lang }>;
-}): Promise<Metadata> {
+}): Promise<Metadata> => {
   const { lang } = await params;
   const { title } = getEducationContent(lang);
 
@@ -21,7 +21,7 @@ export async function generateMetadata({
     title,
     alternates: getLocalizedAlternates("education", lang),
   };
-}
+};
 
 export default async function Page({
   params,

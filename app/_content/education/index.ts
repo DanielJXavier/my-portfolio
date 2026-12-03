@@ -39,7 +39,7 @@ for (const lang of Object.keys(locales) as Lang[]) {
   );
 }
 
-export function getEducationContent(lang: Lang): EducationContent {
+export const getEducationContent = (lang: Lang): EducationContent => {
   const locale = locales[lang];
 
   return {
@@ -50,4 +50,4 @@ export function getEducationContent(lang: Lang): EducationContent {
       ...locale.items[item.schoolId],
     })),
   };
-}
+};

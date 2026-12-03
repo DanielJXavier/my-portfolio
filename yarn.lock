@@ -2256,7 +2256,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@typescript-eslint/types@npm:8.74.0, @typescript-eslint/types@npm:^8.72.2, @typescript-eslint/types@npm:^8.74.0":
+"@typescript-eslint/types@npm:8.74.0, @typescript-eslint/types@npm:^8.66.0, @typescript-eslint/types@npm:^8.72.2, @typescript-eslint/types@npm:^8.74.0":
   version: 8.74.0
   resolution: "@typescript-eslint/types@npm:8.74.0"
   checksum: 10c0/211e96af23e34e61a2d545e9438366ed6c63663fea52d1d6150f293668924df7b76d362e8dcadf47d706fbb4b16159d7f752d1220c8a4ae93706c59f3bc7a123
@@ -2286,7 +2286,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@typescript-eslint/utils@npm:8.74.0":
+"@typescript-eslint/utils@npm:8.74.0, @typescript-eslint/utils@npm:^8.66.0":
   version: 8.74.0
   resolution: "@typescript-eslint/utils@npm:8.74.0"
   dependencies:
@@ -4317,6 +4317,18 @@ __metadata:
   peerDependencies:
     eslint: ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9
   checksum: 10c0/d93354e03b0cf66f018d5c50964e074dffe4ddf1f9b535fa020d19c4ae45f89c1a16e9391ca61ac3b19f7042c751ac0d361a056a65cbd1de24718a53ff8daa6e
+  languageName: node
+  linkType: hard
+
+"eslint-plugin-prefer-arrow-functions@npm:^3.10.2":
+  version: 3.10.2
+  resolution: "eslint-plugin-prefer-arrow-functions@npm:3.10.2"
+  dependencies:
+    "@typescript-eslint/types": "npm:^8.66.0"
+    "@typescript-eslint/utils": "npm:^8.66.0"
+  peerDependencies:
+    eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
+  checksum: 10c0/800f810d65b821123b13d4ac3f83d5414e449cafafe41314bb23b2122801f5afd4d7a719b9d48e470e77ad82b9db00456cb8ada6a0c5dee9017e12502a813c6d
   languageName: node
   linkType: hard
 
@@ -6765,6 +6777,7 @@ __metadata:
     eslint: "npm:^10.16.0"
     eslint-config-next: "npm:^16.4.6"
     eslint-config-prettier: "npm:^10.1.9"
+    eslint-plugin-prefer-arrow-functions: "npm:^3.10.2"
     jest: "npm:^30.5.2"
     jest-environment-jsdom: "npm:^30.5.2"
     negotiator: "npm:^1.1.0"

@@ -6,11 +6,11 @@ import { getExperienceContent } from "@/app/_content/experience";
 import { Lang } from "@/i18n-config";
 import { getLocalizedAlternates } from "@/app/_metadata";
 
-export async function generateMetadata({
+export const generateMetadata = async ({
   params,
 }: {
   params: Promise<{ lang: Lang }>;
-}): Promise<Metadata> {
+}): Promise<Metadata> => {
   const { lang } = await params;
   const { title } = getExperienceContent(lang);
 
@@ -18,8 +18,10 @@ export async function generateMetadata({
     title,
     alternates: getLocalizedAlternates("experience", lang),
   };
-}
+};
 
 export default function Page() {
-  return <Experience />;
+  return (
+    <Experience />
+  );
 }

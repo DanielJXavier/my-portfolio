@@ -12,5 +12,7 @@ export const metadata: Metadata = {
 };
 
 export default function GlobalNotFound() {
-  return <GlobalNotFoundShell fontClassName={font.className} />;
+  return (
+    <GlobalNotFoundShell fontClassName={font.className} />
+  );
 }

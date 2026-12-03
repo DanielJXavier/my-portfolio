@@ -29,11 +29,9 @@ type MetadataProps = Readonly<{
   params: Promise<{ lang: Lang }>;
 }>;
 
-export function generateStaticParams() {
-  return langStaticParams;
-}
+export const generateStaticParams = () => langStaticParams;
 
-export async function generateMetadata({ params }: MetadataProps): Promise<Metadata> {
+export const generateMetadata = async ({ params }: MetadataProps): Promise<Metadata> => {
   const { lang } = await params;
   const { author } = getSiteContent(lang);
 
@@ -45,7 +43,7 @@ export async function generateMetadata({ params }: MetadataProps): Promise<Metad
     },
     description: author.headline,
   };
-}
+};
 
 const font = Source_Code_Pro({ subsets: ["latin"] });
 

@@ -14,6 +14,4 @@ export type NotFoundContent = {
 
 const locales: Record<Lang, NotFoundContent> = { en, pt };
 
-export function getNotFoundContent(lang: Lang): NotFoundContent {
-  return locales[lang];
-}
+export const getNotFoundContent = (lang: Lang): NotFoundContent => locales[lang];

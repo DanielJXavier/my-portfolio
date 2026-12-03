@@ -4,7 +4,7 @@ import DarkMode from "@/app/_icons/DarkMode";
 import LightMode from "@/app/_icons/LightMode";
 import { useSiteContent } from "@/app/_hooks/useSiteContent";
 
-const ThemeSwitcher = () => {
+export default function ThemeSwitcher() {
   const { themeSwitcher } = useSiteContent();
 
   const [dark, setDark] = useState<boolean>(
@@ -41,6 +41,4 @@ const ThemeSwitcher = () => {
       )}
     </button>
   );
-};
-
-export default ThemeSwitcher;
+}

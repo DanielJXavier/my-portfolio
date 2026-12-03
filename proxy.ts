@@ -20,7 +20,7 @@ const getPreferredLang = (request: NextRequest): string | undefined => {
   return preferredLang;
 };
 
-export function proxy(request: NextRequest) {
+export const proxy = (request: NextRequest) => {
   const { pathname } = request.nextUrl;
 
   const lang = getCurrentLang(pathname);
@@ -34,7 +34,7 @@ export function proxy(request: NextRequest) {
   return NextResponse.redirect(
     new URL(`/${preferredLang}${pathname.replace(/\/$/, "")}`, request.url)
   );
-}
+};
 
 export const config = {
   matcher: [

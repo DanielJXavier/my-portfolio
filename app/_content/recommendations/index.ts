@@ -35,7 +35,7 @@ for (const lang of Object.keys(locales) as Lang[]) {
   );
 }
 
-export function getRecommendationsContent(lang: Lang): RecommendationContent {
+export const getRecommendationsContent = (lang: Lang): RecommendationContent => {
   const locale = locales[lang];
 
   return {
@@ -46,4 +46,4 @@ export function getRecommendationsContent(lang: Lang): RecommendationContent {
       ...locale.items[recommendation.authorId],
     })),
   };
-}
+};

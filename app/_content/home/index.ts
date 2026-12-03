@@ -37,7 +37,7 @@ type HomeLocale = Pick<HomeContent, "greeting" | "aboutProject" | "summary"> & {
 
 const locales: Record<Lang, HomeLocale> = { en, pt };
 
-export function getHomeContent(lang: Lang): HomeContent {
+export const getHomeContent = (lang: Lang): HomeContent => {
   const { greeting, aboutProject, summary, imageAltText } = locales[lang];
   const { author, contact } = getSiteContent(lang);
 
@@ -49,4 +49,4 @@ export function getHomeContent(lang: Lang): HomeContent {
     summary,
     image: { src: PROFILE_IMAGE_PATH, alt: imageAltText },
   };
-}
+};

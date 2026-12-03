@@ -25,9 +25,7 @@ export type ResumeContent = ResumeLocale & { maxSummaryParagraphs: number };
 
 const locales: Record<Lang, ResumeLocale> = { en, pt };
 
-export function getResumeContent(lang: Lang): ResumeContent {
-  return {
+export const getResumeContent = (lang: Lang): ResumeContent => ({
     ...locales[lang],
     maxSummaryParagraphs,
-  };
-}
+  });

@@ -11,6 +11,4 @@ import {
 
 export type LocalizedExperienceContent = LocalizedContent<ExperienceContent>;
 
-export function useExperienceContent(): LocalizedExperienceContent {
-  return useLocalizedContent(getExperienceContent);
-}
+export const useExperienceContent = (): LocalizedExperienceContent => useLocalizedContent(getExperienceContent);

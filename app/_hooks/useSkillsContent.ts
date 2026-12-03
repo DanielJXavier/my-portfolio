@@ -11,6 +11,4 @@ import {
 
 export type LocalizedSkillsContent = LocalizedContent<SkillContent>;
 
-export function useSkillsContent(): LocalizedSkillsContent {
-  return useLocalizedContent(getSkillsContent);
-}
+export const useSkillsContent = (): LocalizedSkillsContent => useLocalizedContent(getSkillsContent);

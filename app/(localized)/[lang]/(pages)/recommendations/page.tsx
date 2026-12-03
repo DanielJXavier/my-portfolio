@@ -9,11 +9,11 @@ import Reviews from "@/app/_icons/Reviews";
 
 import RecommendationItem from "./_components/RecommendationItem";
 
-export async function generateMetadata({
+export const generateMetadata = async ({
   params,
 }: {
   params: Promise<{ lang: Lang }>;
-}): Promise<Metadata> {
+}): Promise<Metadata> => {
   const { lang } = await params;
   const { title } = getRecommendationsContent(lang);
 
@@ -21,7 +21,7 @@ export async function generateMetadata({
     title,
     alternates: getLocalizedAlternates("recommendations", lang),
   };
-}
+};
 
 export default async function Page({
   params,

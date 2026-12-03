@@ -11,6 +11,4 @@ import {
 
 export type LocalizedLanguagesContent = LocalizedContent<LanguageContent>;
 
-export function useLanguagesContent(): LocalizedLanguagesContent {
-  return useLocalizedContent(getLanguagesContent);
-}
+export const useLanguagesContent = (): LocalizedLanguagesContent => useLocalizedContent(getLanguagesContent);

@@ -50,7 +50,7 @@ for (const lang of Object.keys(locales) as Lang[]) {
   );
 }
 
-export function getExperienceContent(lang: Lang): ExperienceContent {
+export const getExperienceContent = (lang: Lang): ExperienceContent => {
   const locale = locales[lang];
 
   return {
@@ -60,4 +60,4 @@ export function getExperienceContent(lang: Lang): ExperienceContent {
       ...locale.items[item.key],
     })),
   };
-}
+};
