@@ -15,6 +15,7 @@ export default function Experience() {
     previousItemsText,
     items,
   } = content;
+
   const { sectionTitles } = useResumeContent();
 
   const visibleExperience = items.filter(({ hidden }) => !hidden);

@@ -57,6 +57,7 @@ describe("proxy", () => {
     (NextResponse.redirect as jest.Mock).mockReturnValue(response);
 
     expect(proxy(makeRequest("/resume"))).toBe(response);
+
     expect(NextResponse.redirect).toHaveBeenCalledWith(
       new URL("https://portfolio.example/en/resume"),
     );

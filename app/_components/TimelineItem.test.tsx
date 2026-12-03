@@ -22,12 +22,15 @@ describe("TimelineItem component", () => {
       "before:from-red-500",
       "before:via-red-500",
     );
+
     expect(
       screen.getByRole("img", { name: "Sample image" }),
     ).toBeInTheDocument();
+
     expect(
       screen.getByRole("heading", { name: "Sample title" }),
     ).toBeInTheDocument();
+
     expect(screen.getByText("Sample details")).toBeInTheDocument();
   });
 

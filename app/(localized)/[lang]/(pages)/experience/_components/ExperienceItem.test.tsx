@@ -22,6 +22,7 @@ jest.mock("@/app/_hooks/useSkillsContent", () => ({
 describe("ExperienceItem component", () => {
   it("renders the component", () => {
     const content = getExperienceContent("en");
+
     const {
       companyId,
       companyName,

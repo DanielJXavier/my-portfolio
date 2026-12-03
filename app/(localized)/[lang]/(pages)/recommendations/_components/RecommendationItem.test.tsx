@@ -9,6 +9,7 @@ import RecommendationItem from "./RecommendationItem";
 describe("RecommendationItem component", () => {
   it("renders the component", () => {
     const recommendations = getRecommendationsContent("en");
+
     const { authorId, authorName, company, role, paragraphs } =
       recommendations.items[0];
 

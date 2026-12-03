@@ -22,6 +22,7 @@ describe("Root layout", () => {
       children: "children",
       params: Promise.resolve({ lang: "en" }),
     });
+
     const markup = renderToStaticMarkup(layout);
 
     expect(markup).toMatchSnapshot();

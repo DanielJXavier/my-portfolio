@@ -72,6 +72,7 @@ export default async function Page({
   params: Promise<{ lang: Lang }>;
 }>) {
   const { lang } = await params;
+
   const { author, contact: links, greeting, aboutProject, summary, image } =
     getHomeContent(lang);
 

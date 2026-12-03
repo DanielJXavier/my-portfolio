@@ -24,15 +24,18 @@ describe("sitemap", () => {
       },
       { en: "/en/resume", pt: "/pt/resume", priority: 0.5 },
     ];
+
     const entries = sitemap();
 
     expect(entries).toHaveLength(expectedPages.length * 2);
 
     for (const { en, pt, priority } of expectedPages) {
       const englishEntry = entries.find(({ url }) => url === `${siteUrl}${en}`);
+
       const portugueseEntry = entries.find(
         ({ url }) => url === `${siteUrl}${pt}`,
       );
+
       const languageAlternates = {
         en: `${siteUrl}${en}`,
         pt: `${siteUrl}${pt}`,
@@ -43,11 +46,13 @@ describe("sitemap", () => {
         changeFrequency: "daily",
         priority,
       });
+
       expect(portugueseEntry).toMatchObject({
         alternates: { languages: languageAlternates },
         changeFrequency: "daily",
         priority,
       });
+
       expect(englishEntry?.lastModified).toBeInstanceOf(Date);
       expect(portugueseEntry?.lastModified).toBe(englishEntry?.lastModified);
     }

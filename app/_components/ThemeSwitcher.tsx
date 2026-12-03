@@ -6,6 +6,7 @@ import { useSiteContent } from "@/app/_hooks/useSiteContent";
 
 const ThemeSwitcher = () => {
   const { themeSwitcher } = useSiteContent();
+
   const [dark, setDark] = useState<boolean>(
     localStorage.theme === "dark" ||
       (!("theme" in localStorage) &&

@@ -10,8 +10,13 @@ export type LocalizedPage =
   | "recommendations";
 
 const getLocalizedPath = (page: LocalizedPage, lang: Lang) => {
-  if (page === "home") return "";
-  if (page === "resume") return "/resume";
+  if (page === "home") {
+    return "";
+  }
+
+  if (page === "resume") {
+    return "/resume";
+  }
 
   return getSiteContent(lang).menu.find(({ key }) => key === page)?.href ?? "";
 };

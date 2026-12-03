@@ -52,6 +52,7 @@ describe("Home page", () => {
 
       const section = screen.getByRole("region", { name: title });
       expect(section).toHaveTextContent(title);
+
       expect(
         within(section).getByRole("link", { name: sourceLinkLabel }),
       ).toHaveAttribute("href", "https://github.com/DanielJXavier/my-portfolio");
@@ -59,7 +60,9 @@ describe("Home page", () => {
       const tools = within(section).getByRole("list", {
         name: toolsLabel,
       });
+
       const toolBadges = within(tools).getAllByRole("img");
+
       expect(toolBadges.map((badge) => badge.getAttribute("alt"))).toEqual([
         "React",
         "Next.js",
@@ -71,6 +74,7 @@ describe("Home page", () => {
         "Cypress",
         "GitHub Actions",
       ]);
+
       expect(
         toolBadges.every(
           (badge) => badge.getAttribute("loading") === "lazy",
@@ -80,6 +84,7 @@ describe("Home page", () => {
       const metrics = within(section).getByRole("list", { name: metricsLabel });
       const badges = within(metrics).getAllByRole("img");
       expect(badges).toHaveLength(5);
+
       expect(
         within(metrics).getAllByRole("link").map((link) => link.getAttribute("href")),
       ).toEqual(
@@ -87,9 +92,11 @@ describe("Home page", () => {
           "https://sonarcloud.io/summary/overall?id=DanielJXavier_my-portfolio&branch=main",
         ),
       );
+
       expect(
         badges.every((badge) => badge.getAttribute("loading") === "lazy"),
       ).toBe(true);
+
       expect(badges.map((badge) => badge.getAttribute("src"))).toEqual(
         expect.arrayContaining([
           expect.stringContaining("metric=alert_status"),

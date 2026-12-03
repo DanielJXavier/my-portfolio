@@ -54,6 +54,7 @@ export default async function RootLayout({
   params,
 }: RootLayoutProps) {
   const { lang } = await params;
+
   return (
     <html lang={lang}>
       <body

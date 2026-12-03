@@ -51,6 +51,7 @@
   "devDependencies": {
     "@formatjs/intl-localematcher": "^0.10.3",
     "@simonsmith/cypress-image-snapshot": "^11.0.0",
+    "@stylistic/eslint-plugin": "^5.10.0",
     "@tailwindcss/postcss": "^4.3.5",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",

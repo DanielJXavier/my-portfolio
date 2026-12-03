@@ -25,6 +25,7 @@ describe("useLocalizedContent", () => {
       lang: "pt",
       title: "pt title",
     });
+
     expect(getContent).toHaveBeenCalledWith("pt");
   });
 
