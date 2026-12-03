@@ -1,5 +1,4 @@
-import Image from "next/image";
-
+import TimelineItem from "@/app/_components/TimelineItem";
 import type { EducationContent } from "@/app/_content/education";
 
 type EducationItemProps = EducationContent["items"][number] &
@@ -27,30 +26,21 @@ export default function EducationItem({
   hasBlackLogo,
 }: EducationItemProps) {
   return (
-    <article
-      className={`my-6 sm:my-10 relative before:content-[''] before:absolute before:top-10 before:-bottom-5.25 before:sm:-bottom-9 last-of-type:before:bottom-0 before:left-4 before:ml-0.5 before:w-1 before:bg-gradient-to-b ${mapSchoolIdToColor[schoolId]} before:to-background before:-z-10`}
-      data-testid="education-item"
-    >
-      <header className="flex items-start gap-x-2">
-        <Image
-          className={`rounded-full ${
-            hasBlackLogo ? "border-2 border-solid border-secondary" : ""
-          }`}
-          src={`/images/education/${schoolId}.jpg`}
-          width={40}
-          height={40}
-          alt={`${imageAltText.prefix}${schoolName}${imageAltText.sufix}`}
-        />
-
-        <h2 className="text-base sm:text-lg md:text-xl xl:text-2xl font-bold leading-tight">
+    <TimelineItem
+      imageSrc={`/images/education/${schoolId}.jpg`}
+      imageAlt={`${imageAltText.prefix}${schoolName}${imageAltText.sufix}`}
+      title={
+        <>
           {fieldOfStudy} @ {schoolName}
           <span className="text-xs md:text-sm">
-            {" "}
-            ({startYear} ~ {endYear})
+            {" "}({startYear} ~ {endYear})
           </span>
-        </h2>
-      </header>
-
+        </>
+      }
+      lineColor={mapSchoolIdToColor[schoolId]}
+      hasBlackLogo={hasBlackLogo}
+      testId="education-item"
+    >
       <section className="pl-14 lg:px-14">
         <h3 className="xl:text-xl">{degree}</h3>
       </section>
@@ -62,6 +52,6 @@ export default function EducationItem({
           ))}
         </ul>
       </section>
-    </article>
+    </TimelineItem>
   );
 }

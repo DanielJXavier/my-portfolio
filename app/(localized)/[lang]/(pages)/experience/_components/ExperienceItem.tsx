@@ -1,7 +1,6 @@
 import { useContext } from "react";
 
-import Image from "next/image";
-
+import TimelineItem from "@/app/_components/TimelineItem";
 import { useSkillsContent } from "@/app/_hooks/useSkillsContent";
 
 import type { Experience } from "@/app/_content/experience/shared";
@@ -63,32 +62,22 @@ export default function ExperienceItem({
   const relatedHardSkills = hardSkills.filter(({ key }) => mainStack.includes(key));
 
   return (
-    <article
-      className={`my-6 sm:my-10 relative before:content-[''] before:absolute before:top-10 before:-bottom-5.25 before:sm:-bottom-9 last-of-type:before:bottom-0 before:left-4 before:ml-0.5 before:w-1 before:bg-linear-to-b ${mapCompanyIdToColor[companyId]} before:to-background before:-z-10`}
-      data-testid="experience-item"
-    >
-      <header className="flex items-start gap-x-2">
-        <span className="relative block size-10 shrink-0">
-          <Image
-            className={`size-10 rounded-full ${
-              hasBlackLogo ? "border-2 border-solid border-secondary" : ""
-            }`}
-            src={`/images/experience/${companyId}.jpg`}
-            fill
-            sizes="40px"
-            alt={`${imageAltText.prefix}${companyName}${imageAltText.sufix}`}
-          />
-        </span>
-
-        <h2 className="text-base sm:text-lg md:text-xl xl:text-2xl font-bold leading-tight">
+    <TimelineItem
+      imageSrc={`/images/experience/${companyId}.jpg`}
+      imageAlt={`${imageAltText.prefix}${companyName}${imageAltText.sufix}`}
+      title={
+        <>
           {role} @ {companyName}
           <span className="text-xs md:text-sm">
             {" "}
             ({startDate} {dateSeparatorText} {endDate ?? endDateText})
           </span>
-        </h2>
-      </header>
-
+        </>
+      }
+      lineColor={mapCompanyIdToColor[companyId]}
+      hasBlackLogo={hasBlackLogo}
+      testId="experience-item"
+    >
       {experienceMode === "detailed" && (
         <>
           <section className="pl-14 xl:px-14">
@@ -110,6 +99,6 @@ export default function ExperienceItem({
           )}
         </>
       )}
-    </article>
+    </TimelineItem>
   );
 }
