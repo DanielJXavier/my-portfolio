@@ -15,7 +15,7 @@ import shuffle from "./_utils/shuffle";
 const mapSizeToFontSize = {
   1: "text-sm md:text-base lg:text-lg",
   2: "text-base md:text-xl lg:text-2xl",
-  3: "text-xl md:text-2px	lg:text-3xl",
+  3: "text-xl md:text-2xl lg:text-3xl",
   4: "text-2xl md:text-4xl lg:text-5xl",
   5: "text-3xl md:text-5xl lg:text-6xl",
 };
