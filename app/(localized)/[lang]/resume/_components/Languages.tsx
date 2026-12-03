@@ -1,7 +1,7 @@
 import { useLanguagesContent } from "@/app/_hooks/useLanguagesContent";
 import { useResumeContent } from "@/app/_hooks/useResumeContent";
 
-import VisibilityControl from "./VisibiltyControl";
+import VisibilityControl from "./VisibilityControl";
 
 export default function Languages() {
   const { items } = useLanguagesContent();

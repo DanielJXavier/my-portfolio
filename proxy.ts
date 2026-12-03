@@ -6,7 +6,7 @@ import Negotiator from "negotiator";
 
 import { getCurrentLang, i18n } from "./i18n-config";
 
-const getPreferedLang = (request: NextRequest): string | undefined => {
+const getPreferredLang = (request: NextRequest): string | undefined => {
   const negotiatorHeaders: Record<string, string> = {};
 
   request.headers.forEach((value, key) => (negotiatorHeaders[key] = value));
@@ -15,9 +15,9 @@ const getPreferedLang = (request: NextRequest): string | undefined => {
     i18n.langs
   );
 
-  const preferedLang = matchLocale(languages, i18n.langs, i18n.defaultLang);
+  const preferredLang = matchLocale(languages, i18n.langs, i18n.defaultLang);
 
-  return preferedLang;
+  return preferredLang;
 };
 
 export function proxy(request: NextRequest) {
@@ -29,10 +29,10 @@ export function proxy(request: NextRequest) {
     return NextResponse.next();
   }
 
-  const preferedLang = getPreferedLang(request);
+  const preferredLang = getPreferredLang(request);
 
   return NextResponse.redirect(
-    new URL(`/${preferedLang}${pathname.replace(/\/$/, "")}`, request.url)
+    new URL(`/${preferredLang}${pathname.replace(/\/$/, "")}`, request.url)
   );
 }
 

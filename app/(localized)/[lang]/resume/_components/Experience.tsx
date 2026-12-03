@@ -2,7 +2,7 @@ import { useExperienceContent } from "@/app/_hooks/useExperienceContent";
 import { useSkillsContent } from "@/app/_hooks/useSkillsContent";
 import { useResumeContent } from "@/app/_hooks/useResumeContent";
 
-import VisibilityControl from "./VisibiltyControl";
+import VisibilityControl from "./VisibilityControl";
 
 export default function Experience() {
   const content = useExperienceContent();

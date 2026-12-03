@@ -2,17 +2,17 @@ import "@testing-library/jest-dom";
 
 import { fireEvent, render, screen } from "@testing-library/react";
 
-import VisibiltyControl from "./VisibiltyControl";
+import VisibilityControl from "./VisibilityControl";
 
-describe("VisibiltyControl component", () => {
+describe("VisibilityControl component", () => {
   it("renders the component", () => {
-    const { container } = render(<VisibiltyControl>children</VisibiltyControl>);
+    const { container } = render(<VisibilityControl>children</VisibilityControl>);
 
     expect(container).toMatchSnapshot();
   });
 
   it("hide the children when printing", () => {
-    render(<VisibiltyControl>children</VisibiltyControl>);
+    render(<VisibilityControl>children</VisibilityControl>);
 
     const visibilityControl = screen.getByTestId("visibility-control");
 

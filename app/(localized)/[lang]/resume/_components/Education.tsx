@@ -1,7 +1,7 @@
 import { useEducationContent } from "@/app/_hooks/useEducationContent";
 import { useResumeContent } from "@/app/_hooks/useResumeContent";
 
-import VisibilityControl from "./VisibiltyControl";
+import VisibilityControl from "./VisibilityControl";
 
 export default function Education() {
   const { items } = useEducationContent();
