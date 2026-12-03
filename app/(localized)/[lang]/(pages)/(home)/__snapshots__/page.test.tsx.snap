@@ -183,142 +183,137 @@ exports[`Home page renders the page 1`] = `
         View source on GitHub
       </a>
     </div>
-    <div
+    <ul
       aria-label="Technologies and tools"
-      class="mt-3"
-      role="group"
+      class="mt-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 lg:justify-start"
     >
-      <ul
-        class="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 lg:justify-start"
+      <li
+        class="relative block h-5"
+        style="width: 55px;"
       >
-        <li
-          class="relative block h-5"
-          style="width: 55px;"
-        >
-          <img
-            alt="React"
-            class="object-contain"
-            data-nimg="fill"
-            decoding="async"
-            loading="lazy"
-            src="https://shields.io/badge/react-545454?logo=react"
-            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
-          />
-        </li>
-        <li
-          class="relative block h-5"
-          style="width: 65px;"
-        >
-          <img
-            alt="Next.js"
-            class="object-contain"
-            data-nimg="fill"
-            decoding="async"
-            loading="lazy"
-            src="https://shields.io/badge/next.js-545454?logo=next.js"
-            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
-          />
-        </li>
-        <li
-          class="relative block h-5"
-          style="width: 89px;"
-        >
-          <img
-            alt="Tailwind CSS"
-            class="object-contain"
-            data-nimg="fill"
-            decoding="async"
-            loading="lazy"
-            src="https://shields.io/badge/tailwindcss-545454?logo=tailwindcss"
-            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
-          />
-        </li>
-        <li
-          class="relative block h-5"
-          style="width: 83px;"
-        >
-          <img
-            alt="TypeScript"
-            class="object-contain"
-            data-nimg="fill"
-            decoding="async"
-            loading="lazy"
-            src="https://shields.io/badge/typescript-545454?logo=typescript"
-            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
-          />
-        </li>
-        <li
-          class="relative block h-5"
-          style="width: 61px;"
-        >
-          <img
-            alt="Vercel"
-            class="object-contain"
-            data-nimg="fill"
-            decoding="async"
-            loading="lazy"
-            src="https://shields.io/badge/vercel-545454?logo=vercel"
-            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
-          />
-        </li>
-        <li
-          class="relative block h-5"
-          style="width: 49px;"
-        >
-          <img
-            alt="Jest"
-            class="object-contain"
-            data-nimg="fill"
-            decoding="async"
-            loading="lazy"
-            src="https://shields.io/badge/jest-545454?logo=jest"
-            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
-          />
-        </li>
-        <li
-          class="relative block h-5"
-          style="width: 101px;"
-        >
-          <img
-            alt="Testing Library"
-            class="object-contain"
-            data-nimg="fill"
-            decoding="async"
-            loading="lazy"
-            src="https://shields.io/badge/testinglibrary-545454?logo=testinglibrary"
-            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
-          />
-        </li>
-        <li
-          class="relative block h-5"
-          style="width: 69px;"
-        >
-          <img
-            alt="Cypress"
-            class="object-contain"
-            data-nimg="fill"
-            decoding="async"
-            loading="lazy"
-            src="https://shields.io/badge/cypress-545454?logo=cypress"
-            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
-          />
-        </li>
-        <li
-          class="relative block h-5"
-          style="width: 103px;"
-        >
-          <img
-            alt="GitHub Actions"
-            class="object-contain"
-            data-nimg="fill"
-            decoding="async"
-            loading="lazy"
-            src="https://shields.io/badge/githubactions-545454?logo=githubactions"
-            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
-          />
-        </li>
-      </ul>
-    </div>
+        <img
+          alt="React"
+          class="object-contain"
+          data-nimg="fill"
+          decoding="async"
+          loading="lazy"
+          src="https://shields.io/badge/react-545454?logo=react"
+          style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+        />
+      </li>
+      <li
+        class="relative block h-5"
+        style="width: 65px;"
+      >
+        <img
+          alt="Next.js"
+          class="object-contain"
+          data-nimg="fill"
+          decoding="async"
+          loading="lazy"
+          src="https://shields.io/badge/next.js-545454?logo=next.js"
+          style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+        />
+      </li>
+      <li
+        class="relative block h-5"
+        style="width: 89px;"
+      >
+        <img
+          alt="Tailwind CSS"
+          class="object-contain"
+          data-nimg="fill"
+          decoding="async"
+          loading="lazy"
+          src="https://shields.io/badge/tailwindcss-545454?logo=tailwindcss"
+          style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+        />
+      </li>
+      <li
+        class="relative block h-5"
+        style="width: 83px;"
+      >
+        <img
+          alt="TypeScript"
+          class="object-contain"
+          data-nimg="fill"
+          decoding="async"
+          loading="lazy"
+          src="https://shields.io/badge/typescript-545454?logo=typescript"
+          style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+        />
+      </li>
+      <li
+        class="relative block h-5"
+        style="width: 61px;"
+      >
+        <img
+          alt="Vercel"
+          class="object-contain"
+          data-nimg="fill"
+          decoding="async"
+          loading="lazy"
+          src="https://shields.io/badge/vercel-545454?logo=vercel"
+          style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+        />
+      </li>
+      <li
+        class="relative block h-5"
+        style="width: 49px;"
+      >
+        <img
+          alt="Jest"
+          class="object-contain"
+          data-nimg="fill"
+          decoding="async"
+          loading="lazy"
+          src="https://shields.io/badge/jest-545454?logo=jest"
+          style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+        />
+      </li>
+      <li
+        class="relative block h-5"
+        style="width: 101px;"
+      >
+        <img
+          alt="Testing Library"
+          class="object-contain"
+          data-nimg="fill"
+          decoding="async"
+          loading="lazy"
+          src="https://shields.io/badge/testinglibrary-545454?logo=testinglibrary"
+          style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+        />
+      </li>
+      <li
+        class="relative block h-5"
+        style="width: 69px;"
+      >
+        <img
+          alt="Cypress"
+          class="object-contain"
+          data-nimg="fill"
+          decoding="async"
+          loading="lazy"
+          src="https://shields.io/badge/cypress-545454?logo=cypress"
+          style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+        />
+      </li>
+      <li
+        class="relative block h-5"
+        style="width: 103px;"
+      >
+        <img
+          alt="GitHub Actions"
+          class="object-contain"
+          data-nimg="fill"
+          decoding="async"
+          loading="lazy"
+          src="https://shields.io/badge/githubactions-545454?logo=githubactions"
+          style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+        />
+      </li>
+    </ul>
     <ul
       aria-label="Code quality metrics"
       class="mx-auto mt-3 flex w-fit max-w-full flex-wrap items-center justify-center gap-x-3 gap-y-1 py-2 lg:mx-0 lg:justify-start"

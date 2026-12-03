@@ -179,24 +179,25 @@ export default async function Page({
           </a>
         </div>
 
-        <div className="mt-3" role="group" aria-label={aboutProject.toolsLabel}>
-          <ul className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 lg:justify-start">
-            {TECHNOLOGY_BADGES.map(({ name, badge, logo, width }) => (
-              <li key={badge} className="relative block h-5" style={{ width }}>
-                <Image
-                  src={`https://shields.io/badge/${badge}-545454?logo=${logo}`}
-                  alt={name}
-                  fill
-                  sizes={`${width}px`}
-                  unoptimized
-                  loading="lazy"
-                  decoding="async"
-                  className="object-contain"
-                />
-              </li>
-            ))}
-          </ul>
-        </div>
+        <ul
+          className="mt-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 lg:justify-start"
+          aria-label={aboutProject.toolsLabel}
+        >
+          {TECHNOLOGY_BADGES.map(({ name, badge, logo, width }) => (
+            <li key={badge} className="relative block h-5" style={{ width }}>
+              <Image
+                src={`https://shields.io/badge/${badge}-545454?logo=${logo}`}
+                alt={name}
+                fill
+                sizes={`${width}px`}
+                unoptimized
+                loading="lazy"
+                decoding="async"
+                className="object-contain"
+              />
+            </li>
+          ))}
+        </ul>
 
         <ul
           className="mx-auto mt-3 flex w-fit max-w-full flex-wrap items-center justify-center gap-x-3 gap-y-1 py-2 lg:mx-0 lg:justify-start"

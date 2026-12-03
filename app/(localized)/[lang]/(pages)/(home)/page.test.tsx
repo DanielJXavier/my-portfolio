@@ -56,7 +56,7 @@ describe("Home page", () => {
         within(section).getByRole("link", { name: sourceLinkLabel }),
       ).toHaveAttribute("href", "https://github.com/DanielJXavier/my-portfolio");
 
-      const tools = within(section).getByRole("group", {
+      const tools = within(section).getByRole("list", {
         name: toolsLabel,
       });
       const toolBadges = within(tools).getAllByRole("img");
@@ -71,7 +71,6 @@ describe("Home page", () => {
         "Cypress",
         "GitHub Actions",
       ]);
-      expect(within(tools).getAllByRole("list")).toHaveLength(1);
       expect(
         toolBadges.every(
           (badge) => badge.getAttribute("loading") === "lazy",
