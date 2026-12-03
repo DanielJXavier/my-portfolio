@@ -1,6 +1,6 @@
 // Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
-exports[`VisibiltyControl component renders the component 1`] = `
+exports[`VisibilityControl component renders the component 1`] = `
 <div>
   <li
     class=" flex gap-x-1.5 "

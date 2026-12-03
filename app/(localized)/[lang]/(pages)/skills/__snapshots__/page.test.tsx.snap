@@ -100,7 +100,7 @@ exports[`Skills page (Server-side) renders the page 1`] = `
       Responsive Design
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       SEO
     </span>
@@ -150,7 +150,7 @@ exports[`Skills page (Server-side) renders the page 1`] = `
       jQuery
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Web Accessibility
     </span>
@@ -230,7 +230,7 @@ exports[`Skills page (Server-side) renders the page 1`] = `
       MACH architecture
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Node.js
     </span>
@@ -240,7 +240,7 @@ exports[`Skills page (Server-side) renders the page 1`] = `
       Nest.js
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Express
     </span>
@@ -270,22 +270,22 @@ exports[`Skills page (Server-side) renders the page 1`] = `
       .NET
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Unit tests
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Jest
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Code Coverage
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       React Testing Library
     </span>
@@ -305,7 +305,7 @@ exports[`Skills page (Server-side) renders the page 1`] = `
       Playwright
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       HTTP
     </span>
@@ -320,17 +320,17 @@ exports[`Skills page (Server-side) renders the page 1`] = `
       REST
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Contentful
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Cursor
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Copilot
     </span>
@@ -360,7 +360,7 @@ exports[`Skills page (Server-side) renders the page 1`] = `
       Laravel
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Nginx
     </span>
@@ -370,7 +370,7 @@ exports[`Skills page (Server-side) renders the page 1`] = `
       Apache
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Linux Servers
     </span>
@@ -380,7 +380,7 @@ exports[`Skills page (Server-side) renders the page 1`] = `
       Windows Servers
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Stripe
     </span>
@@ -460,7 +460,7 @@ exports[`Skills page (Server-side) renders the page 1`] = `
       Vercel
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       SQL
     </span>
@@ -520,7 +520,7 @@ exports[`Skills page (Server-side) renders the page 1`] = `
       BPMN
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Git
     </span>
@@ -555,12 +555,12 @@ exports[`Skills page (Server-side) renders the page 1`] = `
       Google Ad Manager
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Agile
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Scrum
     </span>
@@ -670,17 +670,17 @@ exports[`Skills page (Server-side) renders the page 1`] = `
       Adaptability
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Time Management
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Organization
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Strategic Thinking
     </span>
@@ -700,17 +700,17 @@ exports[`Skills page (Server-side) renders the page 1`] = `
       Resilience
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Critical Thinking
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Creativity
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Active Listening
     </span>
@@ -725,17 +725,17 @@ exports[`Skills page (Server-side) renders the page 1`] = `
       Ethical Decision Making
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Customer Orientation
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Stakeholder Management
     </span>
     <span
-      class="text-xl md:text-2px	lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
+      class="text-xl md:text-2xl lg:text-3xl font-light tracking-tighter [word-spacing:-0.35em]"
     >
       Learning Agility
     </span>
