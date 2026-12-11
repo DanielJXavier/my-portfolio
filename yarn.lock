@@ -2369,7 +2369,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@typescript-eslint/types@npm:8.75.0, @typescript-eslint/types@npm:^8.66.0, @typescript-eslint/types@npm:^8.74.0, @typescript-eslint/types@npm:^8.75.0":
+"@typescript-eslint/types@npm:8.75.0, @typescript-eslint/types@npm:^8.74.0, @typescript-eslint/types@npm:^8.75.0":
   version: 8.75.0
   resolution: "@typescript-eslint/types@npm:8.75.0"
   checksum: 10c0/90a63a92ab00ae338ae6aaa9cfe65a2bc2aff154d7bf5e8b46feb723e771b1e62da8bd91a4f177e298105a80e52fb987abcd6bf53d778c2c6eb12e633de89594
@@ -2399,7 +2399,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@typescript-eslint/utils@npm:8.75.0, @typescript-eslint/utils@npm:^8.66.0":
+"@typescript-eslint/utils@npm:8.75.0, @typescript-eslint/utils@npm:^8.74.0":
   version: 8.75.0
   resolution: "@typescript-eslint/utils@npm:8.75.0"
   dependencies:
@@ -4426,15 +4426,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-prefer-arrow-functions@npm:^3.10.2":
-  version: 3.10.2
-  resolution: "eslint-plugin-prefer-arrow-functions@npm:3.10.2"
+"eslint-plugin-prefer-arrow-functions@npm:^4.0.0":
+  version: 4.0.0
+  resolution: "eslint-plugin-prefer-arrow-functions@npm:4.0.0"
   dependencies:
-    "@typescript-eslint/types": "npm:^8.66.0"
-    "@typescript-eslint/utils": "npm:^8.66.0"
+    "@typescript-eslint/types": "npm:^8.74.0"
+    "@typescript-eslint/utils": "npm:^8.74.0"
   peerDependencies:
     eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
-  checksum: 10c0/800f810d65b821123b13d4ac3f83d5414e449cafafe41314bb23b2122801f5afd4d7a719b9d48e470e77ad82b9db00456cb8ada6a0c5dee9017e12502a813c6d
+  checksum: 10c0/a41d60765957719d9e2c3ee121686e76f7875056a463bfd71a6f214315a284c868d9ca67648a8ad63507588b4ace45aa22298799f3813f8b794844b90ed4ed4f
   languageName: node
   linkType: hard
 
@@ -6874,7 +6874,7 @@ __metadata:
     eslint: "npm:^10.16.0"
     eslint-config-next: "npm:^16.5.1"
     eslint-config-prettier: "npm:^10.2.0"
-    eslint-plugin-prefer-arrow-functions: "npm:^3.10.2"
+    eslint-plugin-prefer-arrow-functions: "npm:^4.0.0"
     jest: "npm:^30.5.2"
     jest-environment-jsdom: "npm:^30.5.2"
     negotiator: "npm:^1.1.0"
