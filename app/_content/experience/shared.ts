@@ -51,10 +51,10 @@ export const experience: Experience[] = [
       "cypress",
       "claude"
     ],
-    resume: true,
+    resume: false,
     resumeAccomplishments: [1, 2, 3],
     hasBlackLogo: false,
-    hidden: false,
+    hidden: true,
   },
   {
     key: "yestechnology-1",
@@ -75,7 +75,7 @@ export const experience: Experience[] = [
     resume: false,
     resumeAccomplishments: [],
     hasBlackLogo: true,
-    hidden: false,
+    hidden: true,
   },
   {
     key: "pdsacademy-1",
