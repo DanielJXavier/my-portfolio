@@ -97,7 +97,7 @@ export default async function Page({
           <div className="relative w-48 md:w-60 lg:w-72 xl:w-80 2xl:w-96 h-48 md:h-60 lg:h-72 xl:h-80 2xl:h-96">
             <Image
               className="object-contain rounded-full"
-              priority={true}
+              preload={true}
               src={image.src}
               fill
               sizes="(min-width: 1536px) 384px, (min-width: 1280px) 320px, (min-width: 1024px) 288px, (min-width: 768px) 240px, 192px"
